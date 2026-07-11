@@ -6,7 +6,7 @@
     <button mat-icon-button (click)="themeService.toggle()" [title]="themeService.isDark ? 'Switch to light mode' : 'Switch to dark mode'" aria-label="Toggle colour scheme">
       <mat-icon>{{ themeService.isDark ? 'light_mode' : 'dark_mode' }}</mat-icon>
     </button>
-    <a mat-button href="https://github.com/wordythebyrd/RetroMatic" target="_blank" aria-label="GitHub Repository">
+    <a mat-button href="https://github.com/MassiveNerds/RetroMatic" target="_blank" aria-label="GitHub Repository">
       <img class="the-header__github-logo" src="../../assets/github-circle-white-transparent.svg" alt="github" />
       GitHub
     </a>
@@ -21,7 +21,7 @@
     </button>
     <mat-menu #appMenu="matMenu">
       <button *ngIf="authService.isLoggedIn()" mat-menu-item [routerLink]="['/home']">My Dashboard</button>
-      <a mat-menu-item href="https://github.com/wordythebyrd/RetroMatic" target="_blank">GitHub</a>
+      <a mat-menu-item href="https://github.com/MassiveNerds/RetroMatic" target="_blank">GitHub</a>
       <button *ngIf="authService.isLoggedIn()" mat-menu-item (click)="logout()">Log out</button>
     </mat-menu>
   </span>
